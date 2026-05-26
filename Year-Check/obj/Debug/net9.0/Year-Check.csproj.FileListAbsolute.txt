@@ -1,0 +1,14 @@
+C:\Users\nguye\RiderProjects\Year-Check\Year-Check\bin\Debug\net9.0\Year-Check.exe
+C:\Users\nguye\RiderProjects\Year-Check\Year-Check\bin\Debug\net9.0\Year-Check.deps.json
+C:\Users\nguye\RiderProjects\Year-Check\Year-Check\bin\Debug\net9.0\Year-Check.runtimeconfig.json
+C:\Users\nguye\RiderProjects\Year-Check\Year-Check\bin\Debug\net9.0\Year-Check.dll
+C:\Users\nguye\RiderProjects\Year-Check\Year-Check\bin\Debug\net9.0\Year-Check.pdb
+C:\Users\nguye\RiderProjects\Year-Check\Year-Check\obj\Debug\net9.0\Year-Check.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nguye\RiderProjects\Year-Check\Year-Check\obj\Debug\net9.0\Year-Check.AssemblyInfoInputs.cache
+C:\Users\nguye\RiderProjects\Year-Check\Year-Check\obj\Debug\net9.0\Year-Check.AssemblyInfo.cs
+C:\Users\nguye\RiderProjects\Year-Check\Year-Check\obj\Debug\net9.0\Year-Check.csproj.CoreCompileInputs.cache
+C:\Users\nguye\RiderProjects\Year-Check\Year-Check\obj\Debug\net9.0\Year-Check.dll
+C:\Users\nguye\RiderProjects\Year-Check\Year-Check\obj\Debug\net9.0\refint\Year-Check.dll
+C:\Users\nguye\RiderProjects\Year-Check\Year-Check\obj\Debug\net9.0\Year-Check.pdb
+C:\Users\nguye\RiderProjects\Year-Check\Year-Check\obj\Debug\net9.0\Year-Check.genruntimeconfig.cache
+C:\Users\nguye\RiderProjects\Year-Check\Year-Check\obj\Debug\net9.0\ref\Year-Check.dll
